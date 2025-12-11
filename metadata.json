@@ -1,0 +1,5 @@
+{
+  "name": "KG-024: Vision Voice",
+  "description": "KG-024: An accessibility tool that generates AI-powered audio descriptions for videos using Gemini 3 Pro.",
+  "requestFramePermissions": []
+}
